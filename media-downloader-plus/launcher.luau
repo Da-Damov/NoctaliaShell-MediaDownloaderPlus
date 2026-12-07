@@ -61,6 +61,16 @@ function onQuery(text)
       glyph = "music",
     })
   elseif value == "" then
+    local clipboard = util.firstLine(noctalia.clipboardText() or "")
+    if util.isUrl(clipboard) then
+      local url = util.normalizeUrl(clipboard)
+      table.insert(rows, {
+        id = "enqueue:video:best:" .. url,
+        title = noctalia.tr("launcher.clipboard"),
+        subtitle = url,
+        glyph = "clipboard",
+      })
+    end
     table.insert(rows, {
       id = "panel",
       title = noctalia.tr("launcher.open_panel"),

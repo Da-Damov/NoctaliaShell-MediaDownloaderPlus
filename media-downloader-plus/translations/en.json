@@ -6,6 +6,7 @@
   },
   "launcher": {
     "audio_mp3": "Audio - MP3",
+    "clipboard": "Download the link in the clipboard",
     "hint": "Paste a link after /dl to download it",
     "open_panel": "Open the downloader panel",
     "queued": "Queued: {title}",

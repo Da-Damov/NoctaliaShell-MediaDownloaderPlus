@@ -36,7 +36,7 @@ or the number of waiting jobs.
 - **Shortcut** (`toggle`): add it in Settings → Control Center. It opens the panel and lights up
   while something is downloading or waiting.
 - **Launcher provider** (`download`): type `/dl`, paste a link, and choose a quick preset. An empty
-  query lists the panel action and recent history.
+  query lists the panel action, a link found in the clipboard, and recent history.
 
 When a download finishes, a notification offers Open and Show in folder. The History section of
 the panel keeps the same actions plus Download again.
