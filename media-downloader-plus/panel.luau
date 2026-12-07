@@ -48,7 +48,7 @@ end
 local function sendCommand(kind, data)
   commandCounter = commandCounter + 1
   noctalia.state.set("command", {
-    nonce = tostring(noctalia.nowMs()) .. "-" .. tostring(commandCounter),
+    nonce = "panel-" .. tostring(noctalia.nowMs()) .. "-" .. tostring(commandCounter),
     kind = kind,
     data = data or {},
   })

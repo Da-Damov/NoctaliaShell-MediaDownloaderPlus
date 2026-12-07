@@ -7,7 +7,7 @@ local commandCounter = 0
 local function sendCommand(kind, data)
   commandCounter = commandCounter + 1
   noctalia.state.set("command", {
-    nonce = tostring(noctalia.nowMs()) .. "-" .. tostring(commandCounter),
+    nonce = "launcher-" .. tostring(noctalia.nowMs()) .. "-" .. tostring(commandCounter),
     kind = kind,
     data = data or {},
   })

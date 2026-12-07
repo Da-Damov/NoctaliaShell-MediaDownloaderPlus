@@ -218,7 +218,7 @@ local function addHistory(item)
     return
   end
   table.insert(history, 1, {
-    title = item.title ~= "" and item.title or item.url,
+    title = item.title and item.title ~= "" and item.title or item.url,
     path = item.files[1],
     url = item.url,
     mode = item.mode,
@@ -235,7 +235,7 @@ local function notify(item)
   if not cfg("notify", true) then
     return
   end
-  local name = item.title ~= "" and item.title or item.url
+  local name = item.title and item.title ~= "" and item.title or item.url
   if item.status == "done" then
     if item.skipped then
       noctalia.notify(noctalia.tr("notify.skipped_title"), name)
@@ -268,6 +268,9 @@ local function finish(item, exitCode)
   if exitCode == 0 then
     item.status = "done"
     item.progress = 1
+    if item.files == nil or #item.files == 0 then
+      item.skipped = true
+    end
     addHistory(item)
   elseif item.canceling then
     item.status = "canceled"
@@ -283,6 +286,11 @@ local function finish(item, exitCode)
   item.eta = nil
   item.exitCode = exitCode
   item.finishedAt = os.time()
+  if item.status == "done" or item.status == "canceled" then
+    for _, name in ipairs({ "output.log", "pid", "exit", "config" }) do
+      noctalia.removeFile(jobDir(item) .. "/" .. name)
+    end
+  end
   notify(item)
   saveQueue()
   publish()
@@ -754,11 +762,16 @@ function onConfigChanged()
   publish()
 end
 
-function onExit()
-  saveQueue()
+function onExit(_, reason)
+  if reason ~= "uninstall" then
+    saveQueue()
+  end
 end
 
 function onNotifyAction(id, path)
+  if type(path) ~= "string" then
+    return
+  end
   if id == "open" then
     noctalia.openPath(path)
   elseif id == "reveal" then
