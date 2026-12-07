@@ -96,5 +96,5 @@ launcher when you want different options.
   closest available format.
 - Playlist downloads are placed in a subfolder named after the playlist.
 - Cookies are read locally by `yt-dlp`. Keep the setting on `none` if you do not need them.
-- Only `translations/en.json` ships with the plugin. Other languages are handled through Noctalia
-  Translate.
+- UI strings ship in English, Russian, Spanish, and French under `translations/`. Other languages
+  are handled through Noctalia Translate.

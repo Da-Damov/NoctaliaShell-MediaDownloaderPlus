@@ -1,0 +1,223 @@
+{
+  "errors": {
+    "exit_code": "yt-dlp s'est arrêté avec le code {code}",
+    "invalid_url": "Ce lien ne ressemble pas à un lien multimédia",
+    "spawn_failed": "Impossible de lancer le téléchargement"
+  },
+  "launcher": {
+    "audio_mp3": "Audio - MP3",
+    "clipboard": "Télécharger le lien du presse-papiers",
+    "hint": "Colle un lien après /dl pour le télécharger",
+    "open_panel": "Ouvrir le panneau de téléchargement",
+    "queued": "En file : {title}",
+    "video_1080": "Vidéo - jusqu'à 1080p",
+    "video_best": "Vidéo - meilleure qualité"
+  },
+  "notify": {
+    "done_title": "Téléchargement terminé",
+    "failed_title": "Échec du téléchargement",
+    "open": "Ouvrir",
+    "reveal": "Afficher dans le dossier",
+    "skipped_title": "Déjà téléchargé"
+  },
+  "panel": {
+    "active": "{count} en cours",
+    "add": "Ajouter à la file",
+    "advanced": "Options avancées",
+    "archive": "Ignorer les téléchargés",
+    "audio": "Audio",
+    "bitrate": "Débit audio",
+    "cancel": "Annuler",
+    "clear": "Effacer le lien",
+    "clear_finished": "Retirer les terminés",
+    "close": "Fermer",
+    "container": "Conteneur",
+    "deps_missing": "Outils manquants : {tools}",
+    "eta": "Reste {value}",
+    "format": "Format audio",
+    "history": "Historique",
+    "history_empty": "Les téléchargements terminés apparaîtront ici.",
+    "install_copied": "Commande d'installation copiée.",
+    "install_copy": "Copier la commande d'installation",
+    "invalid_url": "Ce lien ne ressemble pas à un lien multimédia.",
+    "items": "{count} éléments",
+    "metadata": "Intégrer les métadonnées",
+    "mute": "Sans son",
+    "no_title": "Téléchargement sans titre",
+    "open": "Ouvrir",
+    "open_folder": "Ouvrir le dossier de téléchargement",
+    "paste": "Coller depuis le presse-papiers",
+    "pause": "Mettre la file en pause",
+    "playlist": "Toute la playlist",
+    "playlist_items": "Éléments de la playlist",
+    "playlist_items_placeholder": "Par exemple 1-10 ou 3,5,8",
+    "quality": "Qualité vidéo",
+    "queue": "File d'attente",
+    "queue_empty": "La file est vide pour le moment.",
+    "queued": "Ajouté à la file.",
+    "redownload": "Télécharger à nouveau",
+    "remove": "Supprimer",
+    "resume": "Reprendre la file",
+    "retry": "Réessayer",
+    "reveal": "Afficher dans le dossier",
+    "settings": "Paramètres du plugin",
+    "sponsorblock": "Supprimer les segments sponsorisés",
+    "speed": "{value}/s",
+    "subtitles": "Sous-titres",
+    "thumbnail": "Intégrer la miniature",
+    "title": "Media Downloader Plus",
+    "subtitle": "Téléchargements audio et vidéo avec yt-dlp",
+    "url_placeholder": "Colle un lien ou saisis une URL",
+    "url_required": "Saisis d'abord un lien.",
+    "video": "Vidéo",
+    "waiting": "{count} en attente"
+  },
+  "settings": {
+    "archive": {
+      "description": "Garder une archive des liens téléchargés pour ne pas récupérer deux fois le même média.",
+      "label": "Ignorer les déjà téléchargés"
+    },
+    "audio_format": {
+      "description": "Format utilisé pour convertir les téléchargements audio.",
+      "label": "Format audio par défaut",
+      "options": {
+        "flac": "FLAC",
+        "m4a": "M4A",
+        "mp3": "MP3",
+        "opus": "Opus",
+        "wav": "WAV"
+      }
+    },
+    "audio_quality": {
+      "description": "Débit utilisé pour convertir l'audio. « Meilleur » conserve la qualité source.",
+      "label": "Débit audio par défaut",
+      "options": {
+        "128": "128 kbps",
+        "192": "192 kbps",
+        "256": "256 kbps",
+        "320": "320 kbps",
+        "best": "Meilleur disponible"
+      }
+    },
+    "concurrent_fragments": {
+      "description": "Fragments téléchargés en parallèle pour HLS et DASH. Augmente-le sur une connexion rapide.",
+      "label": "Fragments en parallèle"
+    },
+    "cookies_browser": {
+      "description": "Lire les cookies de ce navigateur pour accéder aux médias privés ou soumis à une limite d'âge.",
+      "label": "Cookies du navigateur",
+      "options": {
+        "brave": "Brave",
+        "chromium": "Chromium",
+        "edge": "Edge",
+        "firefox": "Firefox",
+        "none": "Ne pas utiliser de cookies",
+        "opera": "Opera",
+        "safari": "Safari",
+        "vivaldi": "Vivaldi"
+      }
+    },
+    "embed_metadata": {
+      "description": "Écrire le titre, l'artiste et d'autres tags dans le fichier téléchargé.",
+      "label": "Intégrer les métadonnées"
+    },
+    "embed_thumbnail": {
+      "description": "Utiliser la pochette comme image intégrée quand le format le permet.",
+      "label": "Intégrer la miniature"
+    },
+    "extra_args": {
+      "description": "Arguments yt-dlp supplémentaires, découpés comme une ligne de commande. Ils sont ajoutés après ceux du plugin.",
+      "label": "Arguments yt-dlp supplémentaires"
+    },
+    "folder": {
+      "description": "Où enregistrer les fichiers terminés. Vide utilise ~/Downloads.",
+      "label": "Dossier de téléchargement"
+    },
+    "glyph": {
+      "description": "Icône affichée dans la barre quand le widget est inactif.",
+      "label": "Icône de la barre"
+    },
+    "history_limit": {
+      "description": "Nombre de téléchargements terminés conservés dans l'historique.",
+      "label": "Entrées de l'historique"
+    },
+    "max_concurrent": {
+      "description": "Téléchargements simultanés. Des valeurs élevées consomment plus de bande passante et de CPU.",
+      "label": "Téléchargements en parallèle"
+    },
+    "notify": {
+      "description": "Afficher une notification quand un téléchargement se termine ou échoue.",
+      "label": "Notifications"
+    },
+    "proxy": {
+      "description": "Proxy HTTP, HTTPS ou SOCKS transmis à yt-dlp. Laisse vide pour utiliser celui du système.",
+      "label": "Proxy"
+    },
+    "rate_limit": {
+      "description": "Débit maximal de téléchargement, par exemple 5M ou 800K. Vide pour aucune limite.",
+      "label": "Limite de débit"
+    },
+    "restrict_filenames": {
+      "description": "N'utiliser que des lettres ASCII, des chiffres et des séparateurs simples dans les noms de fichiers.",
+      "label": "Restreindre les noms de fichiers"
+    },
+    "show_text": {
+      "description": "Afficher le pourcentage ou le nombre en file à côté de l'icône.",
+      "label": "Afficher le texte de progression"
+    },
+    "sponsorblock": {
+      "description": "Supprimer les sponsors, intros et autres segments marqués avec SponsorBlock.",
+      "label": "Supprimer les segments sponsorisés"
+    },
+    "subtitle_languages": {
+      "description": "Langues de sous-titres séparées par des virgules, par exemple en,ru ou en.*",
+      "label": "Langues des sous-titres"
+    },
+    "subtitles": {
+      "description": "Télécharger les fichiers de sous-titres avec la vidéo.",
+      "label": "Télécharger les sous-titres"
+    },
+    "video_container": {
+      "description": "Conteneur utilisé pour les téléchargements vidéo. « Auto » laisse yt-dlp choisir.",
+      "label": "Conteneur par défaut",
+      "options": {
+        "auto": "Auto",
+        "mkv": "MKV",
+        "mp4": "MP4",
+        "webm": "WebM"
+      }
+    },
+    "video_quality": {
+      "description": "Qualité présélectionnée dans le panneau. Les hautes résolutions nécessitent une source qui les propose.",
+      "label": "Qualité vidéo par défaut",
+      "options": {
+        "1080": "1080p",
+        "1440": "1440p",
+        "2160": "2160p (4K)",
+        "360": "360p",
+        "480": "480p",
+        "720": "720p",
+        "best": "Meilleur disponible",
+        "worst": "La plus petite"
+      }
+    }
+  },
+  "shortcut": {
+    "label": "Téléchargements"
+  },
+  "status": {
+    "canceled": "Annulé",
+    "done": "Terminé",
+    "failed": "Échec",
+    "paused": "En pause",
+    "queued": "En file",
+    "running": "Téléchargement",
+    "skipped": "Déjà téléchargé"
+  },
+  "widget": {
+    "current": "En cours",
+    "idle": "Media Downloader Plus",
+    "queued": "En attente",
+    "running": "Téléchargement"
+  }
+}
