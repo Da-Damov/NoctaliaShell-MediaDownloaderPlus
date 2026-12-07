@@ -1,0 +1,12 @@
+[[plugin]]
+id = "da-damov/media-downloader-plus"
+name = "Media Downloader Plus"
+version = "1.0.0"
+author = "da-damov"
+license = "AGPL-3.0-or-later"
+icon = "download"
+description = "Queue video and audio downloads with quality presets, live progress, history, and launcher access."
+deprecated = false
+plugin_api = 56
+tags = ["media", "video", "audio", "music", "utility", "bar", "panel", "launcher", "shortcut"]
+dependencies = ["yt-dlp", "ffmpeg", "sh", "kill"]
