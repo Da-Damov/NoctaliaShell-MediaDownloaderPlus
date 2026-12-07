@@ -1,0 +1,239 @@
+id = "da-damov/media-downloader-plus"
+name = "Media Downloader Plus"
+version = "1.0.0"
+plugin_api = 56
+author = "da-damov"
+license = "AGPL-3.0-or-later"
+icon = "download"
+description = "Queue video and audio downloads with quality presets, live progress, history, and launcher access."
+tags = ["media", "video", "audio", "music", "utility", "bar", "panel", "launcher", "shortcut"]
+dependencies = ["yt-dlp", "ffmpeg", "sh", "kill"]
+
+[[setting]]
+key = "folder"
+type = "folder"
+label_key = "settings.folder.label"
+description_key = "settings.folder.description"
+default = "~/Downloads"
+
+[[setting]]
+key = "video_quality"
+type = "select"
+label_key = "settings.video_quality.label"
+description_key = "settings.video_quality.description"
+default = "1080"
+options = [
+  { value = "best", label_key = "settings.video_quality.options.best" },
+  { value = "2160", label_key = "settings.video_quality.options.2160" },
+  { value = "1440", label_key = "settings.video_quality.options.1440" },
+  { value = "1080", label_key = "settings.video_quality.options.1080" },
+  { value = "720", label_key = "settings.video_quality.options.720" },
+  { value = "480", label_key = "settings.video_quality.options.480" },
+  { value = "360", label_key = "settings.video_quality.options.360" },
+  { value = "worst", label_key = "settings.video_quality.options.worst" },
+]
+
+[[setting]]
+key = "video_container"
+type = "select"
+label_key = "settings.video_container.label"
+description_key = "settings.video_container.description"
+default = "auto"
+options = [
+  { value = "auto", label_key = "settings.video_container.options.auto" },
+  { value = "mp4", label_key = "settings.video_container.options.mp4" },
+  { value = "mkv", label_key = "settings.video_container.options.mkv" },
+  { value = "webm", label_key = "settings.video_container.options.webm" },
+]
+
+[[setting]]
+key = "audio_format"
+type = "select"
+label_key = "settings.audio_format.label"
+description_key = "settings.audio_format.description"
+default = "mp3"
+options = [
+  { value = "mp3", label_key = "settings.audio_format.options.mp3" },
+  { value = "m4a", label_key = "settings.audio_format.options.m4a" },
+  { value = "opus", label_key = "settings.audio_format.options.opus" },
+  { value = "flac", label_key = "settings.audio_format.options.flac" },
+  { value = "wav", label_key = "settings.audio_format.options.wav" },
+]
+
+[[setting]]
+key = "audio_quality"
+type = "select"
+label_key = "settings.audio_quality.label"
+description_key = "settings.audio_quality.description"
+default = "192"
+options = [
+  { value = "best", label_key = "settings.audio_quality.options.best" },
+  { value = "320", label_key = "settings.audio_quality.options.320" },
+  { value = "256", label_key = "settings.audio_quality.options.256" },
+  { value = "192", label_key = "settings.audio_quality.options.192" },
+  { value = "128", label_key = "settings.audio_quality.options.128" },
+]
+
+[[setting]]
+key = "embed_metadata"
+type = "bool"
+label_key = "settings.embed_metadata.label"
+description_key = "settings.embed_metadata.description"
+default = true
+
+[[setting]]
+key = "embed_thumbnail"
+type = "bool"
+label_key = "settings.embed_thumbnail.label"
+description_key = "settings.embed_thumbnail.description"
+default = true
+
+[[setting]]
+key = "sponsorblock"
+type = "bool"
+label_key = "settings.sponsorblock.label"
+description_key = "settings.sponsorblock.description"
+default = true
+
+[[setting]]
+key = "subtitles"
+type = "bool"
+label_key = "settings.subtitles.label"
+description_key = "settings.subtitles.description"
+default = false
+
+[[setting]]
+key = "subtitle_languages"
+type = "string"
+label_key = "settings.subtitle_languages.label"
+description_key = "settings.subtitle_languages.description"
+default = "en"
+
+[[setting]]
+key = "archive"
+type = "bool"
+label_key = "settings.archive.label"
+description_key = "settings.archive.description"
+default = true
+
+[[setting]]
+key = "max_concurrent"
+type = "int"
+label_key = "settings.max_concurrent.label"
+description_key = "settings.max_concurrent.description"
+default = 1
+min = 1
+max = 3
+
+[[setting]]
+key = "concurrent_fragments"
+type = "int"
+label_key = "settings.concurrent_fragments.label"
+description_key = "settings.concurrent_fragments.description"
+default = 1
+min = 1
+max = 8
+
+[[setting]]
+key = "history_limit"
+type = "int"
+label_key = "settings.history_limit.label"
+description_key = "settings.history_limit.description"
+default = 50
+min = 10
+max = 200
+
+[[setting]]
+key = "cookies_browser"
+type = "select"
+label_key = "settings.cookies_browser.label"
+description_key = "settings.cookies_browser.description"
+default = "none"
+options = [
+  { value = "none", label_key = "settings.cookies_browser.options.none" },
+  { value = "firefox", label_key = "settings.cookies_browser.options.firefox" },
+  { value = "chromium", label_key = "settings.cookies_browser.options.chromium" },
+  { value = "brave", label_key = "settings.cookies_browser.options.brave" },
+  { value = "edge", label_key = "settings.cookies_browser.options.edge" },
+  { value = "opera", label_key = "settings.cookies_browser.options.opera" },
+  { value = "safari", label_key = "settings.cookies_browser.options.safari" },
+  { value = "vivaldi", label_key = "settings.cookies_browser.options.vivaldi" },
+]
+
+[[setting]]
+key = "proxy"
+type = "string"
+label_key = "settings.proxy.label"
+description_key = "settings.proxy.description"
+default = ""
+
+[[setting]]
+key = "rate_limit"
+type = "string"
+label_key = "settings.rate_limit.label"
+description_key = "settings.rate_limit.description"
+default = ""
+
+[[setting]]
+key = "restrict_filenames"
+type = "bool"
+label_key = "settings.restrict_filenames.label"
+description_key = "settings.restrict_filenames.description"
+default = false
+
+[[setting]]
+key = "notify"
+type = "bool"
+label_key = "settings.notify.label"
+description_key = "settings.notify.description"
+default = true
+
+[[setting]]
+key = "extra_args"
+type = "string"
+label_key = "settings.extra_args.label"
+description_key = "settings.extra_args.description"
+default = ""
+advanced = true
+
+[[service]]
+id = "queue"
+entry = "service.luau"
+
+[[panel]]
+id = "downloader"
+entry = "panel.luau"
+width = 560
+height = 700
+placement = "attached"
+position = "auto"
+open_near_click = true
+
+[[widget]]
+id = "progress"
+entry = "widget.luau"
+
+  [[widget.setting]]
+  key = "glyph"
+  type = "glyph"
+  label_key = "settings.glyph.label"
+  description_key = "settings.glyph.description"
+  default = "download"
+
+  [[widget.setting]]
+  key = "show_text"
+  type = "bool"
+  label_key = "settings.show_text.label"
+  description_key = "settings.show_text.description"
+  default = true
+
+[[shortcut]]
+id = "toggle"
+entry = "shortcut.luau"
+
+[[launcher_provider]]
+id = "download"
+entry = "launcher.luau"
+prefix = "dl"
+glyph = "download"
+include_in_global_search = false

@@ -1,0 +1,222 @@
+{
+  "errors": {
+    "exit_code": "yt-dlp exited with code {code}",
+    "invalid_url": "That does not look like a media link",
+    "spawn_failed": "Could not start the download process"
+  },
+  "launcher": {
+    "audio_mp3": "Audio - MP3",
+    "hint": "Paste a link after /dl to download it",
+    "open_panel": "Open the downloader panel",
+    "queued": "Queued: {title}",
+    "video_1080": "Video - up to 1080p",
+    "video_best": "Video - best quality"
+  },
+  "notify": {
+    "done_title": "Download finished",
+    "failed_title": "Download failed",
+    "open": "Open",
+    "reveal": "Show in folder",
+    "skipped_title": "Already downloaded"
+  },
+  "panel": {
+    "active": "{count} active",
+    "add": "Add to queue",
+    "advanced": "Advanced options",
+    "archive": "Skip downloaded",
+    "audio": "Audio",
+    "bitrate": "Audio bitrate",
+    "cancel": "Cancel",
+    "clear": "Clear the link",
+    "clear_finished": "Clear finished",
+    "close": "Close",
+    "container": "Container",
+    "deps_missing": "Missing tools: {tools}",
+    "eta": "{value} left",
+    "format": "Audio format",
+    "history": "History",
+    "history_empty": "Finished downloads appear here.",
+    "install_copied": "Install command copied.",
+    "install_copy": "Copy install command",
+    "invalid_url": "That does not look like a media link.",
+    "items": "{count} items",
+    "metadata": "Embed metadata",
+    "mute": "No sound",
+    "no_title": "Untitled download",
+    "open": "Open",
+    "open_folder": "Open download folder",
+    "paste": "Paste from clipboard",
+    "pause": "Pause queue",
+    "playlist": "Whole playlist",
+    "playlist_items": "Playlist items",
+    "playlist_items_placeholder": "For example 1-10 or 3,5,8",
+    "quality": "Video quality",
+    "queue": "Queue",
+    "queue_empty": "Nothing in the queue yet.",
+    "queued": "Added to the queue.",
+    "redownload": "Download again",
+    "remove": "Remove",
+    "resume": "Resume queue",
+    "retry": "Retry",
+    "reveal": "Show in folder",
+    "settings": "Plugin settings",
+    "sponsorblock": "Remove sponsor segments",
+    "speed": "{value}/s",
+    "subtitles": "Subtitles",
+    "thumbnail": "Embed thumbnail",
+    "title": "Media Downloader Plus",
+    "subtitle": "Audio and video downloads powered by yt-dlp",
+    "url_placeholder": "Paste a link or type a URL",
+    "url_required": "Enter a link first.",
+    "video": "Video",
+    "waiting": "{count} waiting"
+  },
+  "settings": {
+    "archive": {
+      "description": "Keep an archive of downloaded links so the same media is not fetched twice.",
+      "label": "Skip already downloaded"
+    },
+    "audio_format": {
+      "description": "Format used when converting audio-only downloads.",
+      "label": "Default audio format",
+      "options": {
+        "flac": "FLAC",
+        "m4a": "M4A",
+        "mp3": "MP3",
+        "opus": "Opus",
+        "wav": "WAV"
+      }
+    },
+    "audio_quality": {
+      "description": "Bitrate used when converting audio. Best keeps the source quality.",
+      "label": "Default audio bitrate",
+      "options": {
+        "128": "128 kbps",
+        "192": "192 kbps",
+        "256": "256 kbps",
+        "320": "320 kbps",
+        "best": "Best available"
+      }
+    },
+    "concurrent_fragments": {
+      "description": "Fragments downloaded in parallel for HLS and DASH streams. Raise it on fast connections.",
+      "label": "Parallel fragments"
+    },
+    "cookies_browser": {
+      "description": "Read cookies from this browser to reach private or age-restricted media.",
+      "label": "Browser cookies",
+      "options": {
+        "brave": "Brave",
+        "chromium": "Chromium",
+        "edge": "Edge",
+        "firefox": "Firefox",
+        "none": "Do not use cookies",
+        "opera": "Opera",
+        "safari": "Safari",
+        "vivaldi": "Vivaldi"
+      }
+    },
+    "embed_metadata": {
+      "description": "Write title, artist, and other tags into the downloaded file.",
+      "label": "Embed metadata"
+    },
+    "embed_thumbnail": {
+      "description": "Use the cover image as embedded artwork when the format supports it.",
+      "label": "Embed thumbnail"
+    },
+    "extra_args": {
+      "description": "Extra yt-dlp arguments, split like a shell command line. They are appended after the plugin's own arguments.",
+      "label": "Extra yt-dlp arguments"
+    },
+    "folder": {
+      "description": "Where finished files are saved. Empty falls back to ~/Downloads.",
+      "label": "Download folder"
+    },
+    "glyph": {
+      "description": "Icon shown on the bar while the widget is idle.",
+      "label": "Bar icon"
+    },
+    "history_limit": {
+      "description": "How many finished downloads stay in the history list.",
+      "label": "History entries"
+    },
+    "max_concurrent": {
+      "description": "Downloads running at the same time. Higher values use more bandwidth and CPU.",
+      "label": "Parallel downloads"
+    },
+    "notify": {
+      "description": "Show a notification when a download finishes or fails.",
+      "label": "Notifications"
+    },
+    "proxy": {
+      "description": "HTTP, HTTPS, or SOCKS proxy passed to yt-dlp. Leave empty to use the system default.",
+      "label": "Proxy"
+    },
+    "rate_limit": {
+      "description": "Maximum download rate such as 5M or 800K. Leave empty for no limit.",
+      "label": "Rate limit"
+    },
+    "restrict_filenames": {
+      "description": "Use only ASCII letters, digits, and simple separators in file names.",
+      "label": "Restrict file names"
+    },
+    "show_text": {
+      "description": "Show the percent or queue count next to the bar icon.",
+      "label": "Show progress text"
+    },
+    "sponsorblock": {
+      "description": "Remove sponsor, intro, and other marked segments with SponsorBlock.",
+      "label": "Remove sponsor segments"
+    },
+    "subtitle_languages": {
+      "description": "Comma-separated subtitle languages, for example en,ru or en.*",
+      "label": "Subtitle languages"
+    },
+    "subtitles": {
+      "description": "Download subtitle files next to video downloads.",
+      "label": "Download subtitles"
+    },
+    "video_container": {
+      "description": "Container used for video downloads. Auto lets yt-dlp choose.",
+      "label": "Default container",
+      "options": {
+        "auto": "Auto",
+        "mkv": "MKV",
+        "mp4": "MP4",
+        "webm": "WebM"
+      }
+    },
+    "video_quality": {
+      "description": "Quality preselected in the panel. Higher resolutions need a source that provides them.",
+      "label": "Default video quality",
+      "options": {
+        "1080": "1080p",
+        "1440": "1440p",
+        "2160": "2160p (4K)",
+        "360": "360p",
+        "480": "480p",
+        "720": "720p",
+        "best": "Best available",
+        "worst": "Smallest"
+      }
+    }
+  },
+  "shortcut": {
+    "label": "Downloads"
+  },
+  "status": {
+    "canceled": "Canceled",
+    "done": "Done",
+    "failed": "Failed",
+    "paused": "Paused",
+    "queued": "Queued",
+    "running": "Downloading",
+    "skipped": "Already downloaded"
+  },
+  "widget": {
+    "current": "Current",
+    "idle": "Media Downloader Plus",
+    "queued": "Waiting",
+    "running": "Downloading"
+  }
+}
